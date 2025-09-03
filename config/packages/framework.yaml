@@ -1,0 +1,11 @@
+framework:
+  secret: 'CHANGE_ME_SECRET'
+  http_method_override: true
+  handle_all_throwables: true
+  router:
+    utf8: true
+  session:
+    handler_id: null
+    cookie_secure: auto
+  php_errors:
+    log: true

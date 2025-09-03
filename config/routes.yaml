@@ -1,0 +1,9 @@
+controllers:
+  resource: '../src/Controller/'
+  type: attribute
+
+# Fallback route for the workshop
+app_home:
+  path: /
+  controller: App\Controller\OrderController::checkout
+  methods: [POST, GET]
